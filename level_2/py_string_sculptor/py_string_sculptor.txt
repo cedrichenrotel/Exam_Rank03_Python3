@@ -1,0 +1,35 @@
+Écris une fonction qui transforme une chaîne en alternant la casse des seuls caractères 
+alphabétiques. Les autres caractères restent inchangés et ne comptent pas pour l’alternance.
+Le premier caractère alphabétique doit être en minuscule, le second en majuscule,
+le troisième en minuscule, etc.
+
+Signature de la fonction:
+
+    def string_sculptor(text: str) -> str:
+
+Exemples:
+
+Entrée
+string_sculptor("hello")
+Sortie
+"hElLo"
+
+Entrée
+string_sculptor("Hello World")
+Sortie
+"hElLo WoRlD"
+
+Entrée
+string_sculptor("aBc123def")
+Sortie
+"aBc123DeF"
+
+Entrée
+string_sculptor("Python3.9!")
+Sortie
+"pYtHoN3.9!"
+
+Entrée
+string_sculptor("")
+Sortie
+""
